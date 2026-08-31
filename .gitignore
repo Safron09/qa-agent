@@ -1,0 +1,26 @@
+# Secrets
+.env
+.env.local
+.env.*.local
+
+# Claude
+.claude/
+
+# Generated output
+qa_report.json
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+.pytest_cache/
+
+# DB (regenerate with seed_database.py)
+sample_data.db
+
+# macOS
+.DS_Store
